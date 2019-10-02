@@ -1,0 +1,1 @@
+This is a 2D Game Engine which you can use to create small 2D Games. The engine is currently under development and is far from complete, but still can be used to make small games like tetris or snake.
