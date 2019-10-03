@@ -12,7 +12,7 @@ You can use the links below to directly download premake and git. And make sure 
 * Now open the generated `2DEngine.sln` and build using Visual Studio
 * You can find the built binaries in the `bin/{configuration}/Engine` folder along with the necessary files
 
-## Link
+## Links
 * [Git binaries](https://git-scm.com/download/win)
 * [Premake binaries](https://github.com/premake/premake-core/releases/download/v5.0.0-alpha14/premake-5.0.0-alpha14-windows.zip)
 
