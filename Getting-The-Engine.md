@@ -16,4 +16,4 @@ You can use the links below to directly download premake and git. And make sure 
 * [Git binaries](https://git-scm.com/download/win)
 * [Premake binaries](https://github.com/premake/premake-core/releases/download/v5.0.0-alpha14/premake-5.0.0-alpha14-windows.zip)
 
-Not that these links may be broken and/or outdated 
+Note that these links may be broken and/or outdated 
